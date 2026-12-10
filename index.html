@@ -13,6 +13,7 @@
       --muted: #94a3b8;
       --accent: #38bdf8;
       --accent-strong: #0ea5e9;
+      --yellow: #facc15;
       --radius: 12px;
     }
 
@@ -117,6 +118,17 @@
       margin-bottom: 2rem;
     }
 
+    .text-yellow {
+      color: var(--yellow);
+    }
+
+    .status-note {
+      margin-top: 1.25rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--yellow);
+    }
+
     .actions {
       display: flex;
       flex-wrap: wrap;
@@ -204,7 +216,7 @@
     <div class="container">
       <section class="hero">
         <span class="eyebrow">City Rail Network</span>
-        <h1>Fast, reliable rail across the city.</h1>
+        <h1>Fast, reliable rail <span class="text-yellow">across the city.</span></h1>
         <p class="lead">
           Welcome to Urban Train. Check live line status, explore station connections,
           and plan your next trip in seconds.
@@ -213,6 +225,7 @@
           <a class="btn btn-primary" href="#routes">Explore Routes</a>
           <a class="btn btn-secondary" href="#schedule">View Schedule</a>
         </div>
+        <p class="status-note">Service Update: All lines running on normal schedule.</p>
       </section>
 
       <section id="routes" class="grid" aria-label="Highlights">
